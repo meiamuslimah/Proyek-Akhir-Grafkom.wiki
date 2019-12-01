@@ -1,11 +1,11 @@
 
-# Laporan Proyek Akhir Mata Kuliah Grafika Komputer KOM 303
+# Laporan Proyek Akhir Mata Kuliah Grafika Komputer KOM 300
 
 ### Nama Aplikasi : Cookie Monster
 ### Anggota Kelompok :</H3>
-* Meia Noer Muslimah G64170029 (Fullstack)
-* Arih Ghina Wiranti G64170046 (Fullstack)
-* Bella Anggita Safitri G64170059 (Fullstack)
+* Meia Noer Muslimah G64170029 (_Fullstack_)
+* Arih Ghina Wiranti G64170046 (_Fullstack_)
+* Bella Anggita Safitri G64170059 (_Fullstack_)
 
 <H3>Tampilan pada Game</H3>
 
