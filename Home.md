@@ -18,8 +18,10 @@
 
 <H3>Deskripsi Game</H3>
 <P> Cookie monster merupakan sebuah game 2D yang dapat dimainkan selama 30 detik untuk mengumpulkan score sebanyak-banyaknya. Score akan bertambah 1 jika monster berhasil memakan cookie dan score akan berkurang 1 jika monster memakan pumpkin.    </P>
-<br></br>
+<br>
 
 <H3>Teknologi yang Digunakan</H3>
-Unity 2018.4.12
+* Unity 2018.4.12 
+* Visual Studio
+* Adobe Photoshop
 
