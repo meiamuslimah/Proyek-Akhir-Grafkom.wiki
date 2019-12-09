@@ -15,12 +15,17 @@
 
 ![image](https://user-images.githubusercontent.com/35291128/69869749-58340580-12e0-11ea-9b91-77e758e75d84.png)
 
+### Video Demo Cookie Monster
+https://youtu.be/cDhJOfz1qzs
+
+### Latar Belakang 
+Game Cookie Monster ini terinspirasi dari Pou yang bernama Food Drop. 
 
 ### Deskripsi Game
 <P> Cookie monster merupakan sebuah game 2D yang dapat dimainkan selama 30 detik untuk mengumpulkan score sebanyak-banyaknya. Score akan bertambah 1 jika monster berhasil memakan cookie dan score akan berkurang 1 jika monster memakan pumpkin. Pumpkin dan cookie akan turun secara bersamaan. Keduanya memiliki bentuk yang begitu mirip.</P>
 
 ### Teknologi yang Digunakan
-* Unity 2018.4.12 
-* Visual Studio
-* Adobe Photoshop
+* Unity 2018.4.12 : digunakan untuk membuat gamenya
+* Visual Studio : digunakan untuk membuat script/kodingan pada game
+* Adobe Photoshop : digunakan untuk membuat aset yang dibutuhkan pada game
 
